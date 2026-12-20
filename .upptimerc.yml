@@ -3,7 +3,9 @@ owner: Ijon6k
 repo: uptime
 user-agent: Ijon6k
 
-sites: []
+sites:
+  - name: Kener Status Page
+    url: https://status.seise.my.id/
 
 status-website:
   baseUrl: /uptime
