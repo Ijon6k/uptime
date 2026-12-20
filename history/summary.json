@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "name": "Kener Status Page",
+    "url": "https://status.seise.my.id/",
+    "icon": "https://icons.duckduckgo.com/ip3/status.seise.my.id.ico",
+    "slug": "kener-status-page",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 1175,
+    "timeDay": 1175,
+    "timeWeek": 1175,
+    "timeMonth": 1175,
+    "timeYear": 1175,
+    "dailyMinutesDown": {}
+  }
+]
