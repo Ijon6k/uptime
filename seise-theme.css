@@ -1,37 +1,37 @@
 :root {
-  --body-background-color: #edf2f6;
-  --body-text-color: #172b3d;
+  --body-background-color: #fff5f8;
+  --body-text-color: #3c2d35;
   --card-background-color: #ffffff;
-  --nav-background-color: #10283d;
-  --nav-border-bottom-color: #27445b;
-  --nav-current-border-bottom-color: #58b8ed;
-  --card-border-color: #d7e1e9;
-  --down-border-left-color: #c84352;
-  --down-background-color: #fff0f1;
-  --down-color-color: #842d39;
-  --degraded-border-left-color: #bd7b18;
-  --degraded-color-color: #79500e;
-  --up-border-left-color: #16805f;
-  --up-color-color: #155b46;
+  --nav-background-color: #633d52;
+  --nav-border-bottom-color: #855b71;
+  --nav-current-border-bottom-color: #f2a8c4;
+  --card-border-color: #eedde5;
+  --down-border-left-color: #be3f59;
+  --down-background-color: #fff0f3;
+  --down-color-color: #842c42;
+  --degraded-border-left-color: #aa761d;
+  --degraded-color-color: #76520f;
+  --up-border-left-color: #28775b;
+  --up-color-color: #18543e;
   --tag-color: #ffffff;
-  --tag-up-background-color: #16805f;
-  --tag-down-background-color: #bd394b;
-  --tag-degraded-background-color: #a36a10;
-  --change-background-color: #fff2cd;
-  --error-button-border-color: #245f9b;
-  --error-button-background-color: #2e73b8;
+  --tag-up-background-color: #28775b;
+  --tag-down-background-color: #b93752;
+  --tag-degraded-background-color: #95620f;
+  --change-background-color: #fff1d1;
+  --error-button-border-color: #984b6b;
+  --error-button-background-color: #a95778;
   --error-button-color: #ffffff;
-  --submit-button-border-color: #245f9b;
-  --submit-button-background-color: #2e73b8;
+  --submit-button-border-color: #984b6b;
+  --submit-button-background-color: #a95778;
   --submit-button-color: #ffffff;
   --graph-opacity: 0.88;
-  --graph-filter: saturate(0.8);
+  --graph-filter: saturate(0.72) hue-rotate(300deg);
 }
 
 html body {
   color-scheme: light;
-  background: linear-gradient(180deg, #e5edf3 0, #edf2f6 18rem, #edf2f6 100%);
-  color: #172b3d;
+  background: linear-gradient(180deg, #fffafd 0, #fff5f8 18rem, #fff5f8 100%);
+  color: #3c2d35;
   font-family: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
   line-height: 1.55;
 }
@@ -39,8 +39,8 @@ html body {
 body > nav {
   padding: 0 1.5rem;
   margin-bottom: 0;
-  background: #10283d;
-  border-bottom: 1px solid #27445b;
+  background: #633d52;
+  border-bottom: 1px solid #855b71;
 }
 
 body > nav .container {
@@ -54,7 +54,7 @@ body > nav .logo {
   gap: 0.75rem;
   padding: 0.75rem 0;
   margin-right: 1.5rem;
-  color: #f1f6fa;
+  color: #fff7fa;
   font-size: 0.98rem;
   font-weight: 650;
   letter-spacing: -0.02em;
@@ -74,7 +74,7 @@ body > nav ul {
 body > nav ul a {
   padding: 1.1rem 0.9rem;
   border-bottom: 2px solid transparent;
-  color: #c6d4e0;
+  color: #f0dfe7;
   font-size: 0.9rem;
   font-weight: 550;
   transition: color 140ms ease, background-color 140ms ease;
@@ -82,12 +82,12 @@ body > nav ul a {
 
 body > nav ul a:hover {
   color: #ffffff;
-  background: #19364f;
+  background: #754b62;
 }
 
 body > nav ul a[aria-current] {
   color: #ffffff;
-  border-bottom-color: #58b8ed;
+  border-bottom-color: #f2a8c4;
 }
 
 main.container {
@@ -99,12 +99,12 @@ main.container > header {
   max-width: 720px;
   margin: 2.5rem 0 3rem;
   padding-left: 1.5rem;
-  border-left: 4px solid #2e86c5;
+  border-left: 4px solid #d8799f;
 }
 
 main.container > header h1 {
   margin: 0 0 0.75rem;
-  color: #132a3d;
+  color: #3b2834;
   font-size: clamp(2.2rem, 5vw, 3.35rem);
   font-weight: 700;
   letter-spacing: -0.055em;
@@ -114,7 +114,7 @@ main.container > header h1 {
 main.container > header .lead {
   max-width: 58ch;
   margin: 0;
-  color: #536779;
+  color: #755c6b;
   font-size: 1.08rem;
   line-height: 1.65;
 }
@@ -123,12 +123,12 @@ main.container > .f.changed {
   align-items: end;
   margin: 0 0 0.85rem;
   padding-bottom: 0.85rem;
-  border-bottom: 1px solid #d5dfe7;
+  border-bottom: 1px solid #eedde5;
 }
 
 main.container > .f.changed h2 {
   margin: 0;
-  color: #20384c;
+  color: #503747;
   font-size: 1.2rem;
   font-weight: 700;
   letter-spacing: -0.025em;
@@ -152,31 +152,31 @@ main.container .r label {
   margin: 0;
   padding: 0.4rem 0.65rem;
   border-radius: 5px;
-  color: #5d7183;
+  color: #785d6d;
   cursor: pointer;
   font-size: 0.86rem;
   transition: color 140ms ease, background-color 140ms ease;
 }
 
 main.container .r label:hover {
-  background: #e1eaf1;
-  color: #1c3e5c;
+  background: #f8e7ee;
+  color: #633d52;
 }
 
 main.container .r input:checked + label {
-  background: #d9ebf6;
-  color: #145783;
+  background: #f7dfe9;
+  color: #713c56;
   font-weight: 700;
 }
 
 main.container .r input:focus-visible + label {
-  outline: 3px solid #2e86c5;
+  outline: 3px solid #b4557b;
   outline-offset: 2px;
 }
 
 main.container article {
   border-radius: 8px;
-  box-shadow: 0 2px 8px rgb(24 49 70 / 6%);
+  box-shadow: 0 2px 8px rgb(91 49 69 / 7%);
 }
 
 main.container > section.live-status article.graph {
@@ -192,7 +192,7 @@ main.container > section.live-status article.graph {
 
 main.container > section.live-status article.graph h4 {
   margin-bottom: 0.7rem;
-  color: #18334a;
+  color: #503747;
   font-size: 1.02rem;
   font-weight: 700;
 }
@@ -202,7 +202,7 @@ main.container > section.live-status article.graph h4 a {
 }
 
 main.container > section.live-status article.graph h4 a:hover {
-  color: #176ca7;
+  color: #9b4b70;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -211,8 +211,8 @@ main.container .data {
   display: inline-block;
   padding: 0.08rem 0.35rem;
   border-radius: 4px;
-  background: #e8f0f5;
-  color: #1b3b54;
+  background: #f9e9ef;
+  color: #5b3549;
   font-variant-numeric: tabular-nums;
   font-weight: 700;
 }
@@ -226,17 +226,17 @@ main.container article.up {
 body > footer {
   margin: 3rem auto 0;
   padding: 1.25rem 1.5rem 2rem;
-  color: #65798a;
+  color: #806b78;
   font-size: 0.86rem;
 }
 
 body > footer a {
-  color: #315d7b;
+  color: #77425c;
   text-underline-offset: 3px;
 }
 
 :where(a, button, input, label):focus-visible {
-  outline-color: #2e86c5;
+  outline-color: #b4557b;
 }
 
 @media (max-width: 640px) {
