@@ -1,0 +1,291 @@
+:root {
+  --body-background-color: #edf2f6;
+  --body-text-color: #172b3d;
+  --card-background-color: #ffffff;
+  --nav-background-color: #10283d;
+  --nav-border-bottom-color: #27445b;
+  --nav-current-border-bottom-color: #58b8ed;
+  --card-border-color: #d7e1e9;
+  --down-border-left-color: #c84352;
+  --down-background-color: #fff0f1;
+  --down-color-color: #842d39;
+  --degraded-border-left-color: #bd7b18;
+  --degraded-color-color: #79500e;
+  --up-border-left-color: #16805f;
+  --up-color-color: #155b46;
+  --tag-color: #ffffff;
+  --tag-up-background-color: #16805f;
+  --tag-down-background-color: #bd394b;
+  --tag-degraded-background-color: #a36a10;
+  --change-background-color: #fff2cd;
+  --error-button-border-color: #245f9b;
+  --error-button-background-color: #2e73b8;
+  --error-button-color: #ffffff;
+  --submit-button-border-color: #245f9b;
+  --submit-button-background-color: #2e73b8;
+  --submit-button-color: #ffffff;
+  --graph-opacity: 0.88;
+  --graph-filter: saturate(0.8);
+}
+
+html body {
+  color-scheme: light;
+  background: linear-gradient(180deg, #e5edf3 0, #edf2f6 18rem, #edf2f6 100%);
+  color: #172b3d;
+  font-family: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.55;
+}
+
+body > nav {
+  padding: 0 1.5rem;
+  margin-bottom: 0;
+  background: #10283d;
+  border-bottom: 1px solid #27445b;
+}
+
+body > nav .container {
+  max-width: 1040px;
+  min-height: 76px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+body > nav .logo {
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  margin-right: 1.5rem;
+  color: #f1f6fa;
+  font-size: 0.98rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+body > nav .logo img {
+  width: 38px;
+  height: 38px;
+  margin-right: 0;
+  border-radius: 10px;
+}
+
+body > nav ul {
+  gap: 0.25rem;
+}
+
+body > nav ul a {
+  padding: 1.1rem 0.9rem;
+  border-bottom: 2px solid transparent;
+  color: #c6d4e0;
+  font-size: 0.9rem;
+  font-weight: 550;
+  transition: color 140ms ease, background-color 140ms ease;
+}
+
+body > nav ul a:hover {
+  color: #ffffff;
+  background: #19364f;
+}
+
+body > nav ul a[aria-current] {
+  color: #ffffff;
+  border-bottom-color: #58b8ed;
+}
+
+main.container {
+  max-width: 1040px;
+  padding: 2.25rem 2rem 0;
+}
+
+main.container > header {
+  max-width: 720px;
+  margin: 2.5rem 0 3rem;
+  padding-left: 1.5rem;
+  border-left: 4px solid #2e86c5;
+}
+
+main.container > header h1 {
+  margin: 0 0 0.75rem;
+  color: #132a3d;
+  font-size: clamp(2.2rem, 5vw, 3.35rem);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+}
+
+main.container > header .lead {
+  max-width: 58ch;
+  margin: 0;
+  color: #536779;
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
+main.container > .f.changed {
+  align-items: end;
+  margin: 0 0 0.85rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid #d5dfe7;
+}
+
+main.container > .f.changed h2 {
+  margin: 0;
+  color: #20384c;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+main.container .r {
+  gap: 0.25rem;
+}
+
+main.container .r input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+main.container .r label {
+  display: block;
+  margin: 0;
+  padding: 0.4rem 0.65rem;
+  border-radius: 5px;
+  color: #5d7183;
+  cursor: pointer;
+  font-size: 0.86rem;
+  transition: color 140ms ease, background-color 140ms ease;
+}
+
+main.container .r label:hover {
+  background: #e1eaf1;
+  color: #1c3e5c;
+}
+
+main.container .r input:checked + label {
+  background: #d9ebf6;
+  color: #145783;
+  font-weight: 700;
+}
+
+main.container .r input:focus-visible + label {
+  outline: 3px solid #2e86c5;
+  outline-offset: 2px;
+}
+
+main.container article {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgb(24 49 70 / 6%);
+}
+
+main.container > section.live-status article.graph {
+  min-height: 112px;
+  padding: 1.25rem 1.4rem;
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(90deg, #ffffff 0%, rgb(255 255 255 / 97%) 52%, rgb(255 255 255 / 30%) 100%),
+    var(--background) !important;
+  background-size: cover, 220px auto !important;
+  background-position: center, right center !important;
+}
+
+main.container > section.live-status article.graph h4 {
+  margin-bottom: 0.7rem;
+  color: #18334a;
+  font-size: 1.02rem;
+  font-weight: 700;
+}
+
+main.container > section.live-status article.graph h4 a {
+  text-decoration: none;
+}
+
+main.container > section.live-status article.graph h4 a:hover {
+  color: #176ca7;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+main.container .data {
+  display: inline-block;
+  padding: 0.08rem 0.35rem;
+  border-radius: 4px;
+  background: #e8f0f5;
+  color: #1b3b54;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+main.container article.down,
+main.container article.degraded,
+main.container article.up {
+  border-left-width: 4px;
+}
+
+body > footer {
+  margin: 3rem auto 0;
+  padding: 1.25rem 1.5rem 2rem;
+  color: #65798a;
+  font-size: 0.86rem;
+}
+
+body > footer a {
+  color: #315d7b;
+  text-underline-offset: 3px;
+}
+
+:where(a, button, input, label):focus-visible {
+  outline-color: #2e86c5;
+}
+
+@media (max-width: 640px) {
+  body > nav {
+    padding: 0 1rem;
+  }
+
+  body > nav .container {
+    min-height: 64px;
+  }
+
+  body > nav .logo img {
+    width: 32px;
+    height: 32px;
+  }
+
+  body > nav ul a {
+    padding: 0.9rem 0.6rem;
+    font-size: 0.84rem;
+  }
+
+  main.container {
+    padding: 1.5rem 1rem 0;
+  }
+
+  main.container > header {
+    margin: 2rem 0 2.25rem;
+    padding-left: 1rem;
+  }
+
+  main.container > header h1 {
+    font-size: clamp(2rem, 10vw, 2.7rem);
+  }
+
+  main.container > .f.changed {
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  main.container > section.live-status article.graph {
+    background-size: cover, 150px auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

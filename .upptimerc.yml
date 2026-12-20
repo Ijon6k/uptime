@@ -9,15 +9,22 @@ sites:
 
 status-website:
   baseUrl: /uptime
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Ijon6k Home Status
-  introTitle: "**Ijon6k Home Status**"
-  introMessage: Status and uptime history for selected home-server services.
+  themeUrl: https://ijon6k.github.io/uptime/seise-theme.css
+  logoUrl: https://ijon6k.github.io/uptime/seise-mark.svg
+  faviconSvg: https://ijon6k.github.io/uptime/seise-mark.svg
+  name: Seise Status
+  introTitle: "**Seise Status**"
+  introMessage: Availability and response history for services on `seise.my.id`.
   navbar:
     - title: Status
       href: /
+    - title: Kener
+      href: https://status.seise.my.id/
     - title: GitHub
       href: https://github.com/Ijon6k/uptime
+
+i18n:
+  footer: "Monitoring by [Upptime](https://upptime.js.org) · Hosted on GitHub Pages"
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
