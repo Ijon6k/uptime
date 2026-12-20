@@ -8,10 +8,10 @@ sites:
     url: https://status.seise.my.id/
 
 status-website:
-  baseUrl: /uptime
-  themeUrl: https://ijon6k.github.io/uptime/seise-theme.css
-  logoUrl: https://ijon6k.github.io/uptime/seise-mark.svg
-  faviconSvg: https://ijon6k.github.io/uptime/seise-mark.svg
+  cname: uptime.seise.my.id
+  themeUrl: https://uptime.seise.my.id/seise-theme.css
+  logoUrl: https://uptime.seise.my.id/seise-mark.svg
+  faviconSvg: https://uptime.seise.my.id/seise-mark.svg
   name: Seise Status
   introTitle: "**Seise Status**"
   introMessage: Availability and response history for services on `seise.my.id`.
