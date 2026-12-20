@@ -12,9 +12,9 @@ status-website:
   themeUrl: https://uptime.seise.my.id/seise-theme.css
   logoUrl: https://uptime.seise.my.id/seise-mark.svg
   faviconSvg: https://uptime.seise.my.id/seise-mark.svg
-  name: Seise Status
-  introTitle: "**Seise Status**"
-  introMessage: Availability and response history for services on `seise.my.id`.
+  name: Ijon6k Status
+  introTitle: "**Ijon6k Status**"
+  introMessage: Live uptime and response history for my services.
   navbar:
     - title: Status
       href: /
