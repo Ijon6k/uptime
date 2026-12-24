@@ -4,17 +4,17 @@
     "url": "https://status.seise.my.id/",
     "icon": "https://icons.duckduckgo.com/ip3/status.seise.my.id.ico",
     "slug": "kener-status-page",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1007,
-    "timeDay": 1052,
-    "timeWeek": 1007,
-    "timeMonth": 1007,
-    "timeYear": 1007,
+    "time": 911,
+    "timeDay": 548,
+    "timeWeek": 911,
+    "timeMonth": 911,
+    "timeYear": 911,
     "dailyMinutesDown": {}
   }
 ]
