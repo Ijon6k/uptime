@@ -5,16 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/status.seise.my.id.ico",
     "slug": "kener-status-page",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 911,
-    "timeDay": 548,
-    "timeWeek": 911,
-    "timeMonth": 911,
-    "timeYear": 911,
-    "dailyMinutesDown": {}
+    "uptime": "90.91%",
+    "uptimeDay": "59.40%",
+    "uptimeWeek": "90.91%",
+    "uptimeMonth": "90.91%",
+    "uptimeYear": "90.91%",
+    "time": 831,
+    "timeDay": 42,
+    "timeWeek": 831,
+    "timeMonth": 831,
+    "timeYear": 831,
+    "dailyMinutesDown": {
+      "2026-12-25": 220,
+      "2026-12-24": 364
+    }
   }
 ]
